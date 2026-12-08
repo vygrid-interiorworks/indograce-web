@@ -1,0 +1,43 @@
+/* styles/tokens.css
+   Indograce Projects — Light Architectural Steel Palette
+   Brand Palette: Crisp Steel Off-White (#F4F6FC), Deep Navy (#0B1536), Brand Red (#E5232E)
+*/
+
+:root {
+  /* Core Surfaces */
+  --bg:           #F4F6FC; /* page background: crisp steel off-white */
+  --panel:        #FFFFFF; /* elevated cards, mega-menu, form panels */
+  --panel-subtle: #E9EEF8; /* recessed surface, badges */
+  --navy:         #0B1536; /* deep navy anchor (footer, primary text, dark blueprint frame) */
+
+  /* Borders & Hairlines */
+  --line:         #D2DCF0; /* crisp architectural borders */
+  --line-hover:   #8CA1CC; /* elevated interactive borders */
+
+  /* Typography Colors */
+  --text:         #0B1536; /* deep navy primary ink (15.5:1 on #F4F6FC) */
+  --text-dim:     #3D4F7A; /* steel-navy secondary ink (7.4:1 on #F4F6FC) */
+
+  /* Brand Red System */
+  --red:          #E5232E; /* brand red: fills, buttons, badges, marquee, CTA band */
+  --red-bright:   #C8141F; /* accessible red text/borders on light (#F4F6FC / #FFFFFF >= 5.4:1) */
+  --red-glow:     rgba(229, 35, 46, 0.28);
+  --red-glow-btn: rgba(229, 35, 46, 0.4);
+
+  /* Layout & Spacing */
+  --max-width:    1440px;
+  --gutter-x:     24px;
+  --header-h:     76px;
+  --radius-card:  20px;
+  --radius-pill:  9999px;
+
+  /* Motion */
+  --ease-forged:  cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-wipe:    cubic-bezier(0.76, 0, 0.24, 1);
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --gutter-x: 64px;
+  }
+}
